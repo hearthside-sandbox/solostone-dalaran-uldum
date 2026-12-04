@@ -4,9 +4,21 @@ SoloStone 双冒险源码 · PR #369
 
 [中文页面](https://hearthside-sandbox.github.io/solostone-dalaran-uldum/) · [English](https://hearthside-sandbox.github.io/solostone-dalaran-uldum/en.html)
 
+## SoloStone Mod 1.0.3 · TOM R2 安装补丁
+
+[下载达拉然与奥丹姆双冒险补丁（24.2 MiB）](https://hearthside-sandbox.github.io/solostone-dalaran-uldum/downloads/SoloStone-Mod-1.0.3-TOM-R2-Adventures-1.0.3-adventure.1.zip)
+
+适用于 SoloStone Mod 全量基线 1.0.3、TOM R2 核心和炉石客户端 37.0.0.254477。退出游戏和启动器，解压后运行「检查兼容性.cmd」，通过后运行「导入双冒险补丁.cmd」。选择包含 install.json 和 app 的安装根目录。重启后从「游戏模式」进入两个冒险。
+
+补丁的 source/ 目录包含适配后的完整源码。还原工具为「还原TOM基线.cmd」。400 个战斗场景以及模拟安装和还原测试已通过。游戏内画面和 Boss 语音待实机确认。
+
+SHA-256 为 8576e241d6287ffee059174bacfb2735613053ac3ab65dc63873c7ccb08c790a。
+
+## 原始 PR #369 源码
+
 此页收录 PR 提交 5ff7032 的全部 133 个变更文件，包含 87 个新增和 46 个修改。
 
-[下载变更源码 ZIP](https://github.com/hearthside-sandbox/solostone-dalaran-uldum/archive/refs/heads/main.zip) · [下载配套完整源码](https://github.com/blamefire159-debug/SoloStone/archive/5ff7032ae79ec4dbae6503c3def89ded50ab0708.zip) · [查看原始 PR](https://github.com/KeyStarr/SoloStone/pull/369)
+[下载变更源码 ZIP](https://github.com/hearthside-sandbox/solostone-dalaran-uldum/archive/648c5584009150bf112eb851d5226853919812d7.zip) · [下载配套完整源码](https://github.com/blamefire159-debug/SoloStone/archive/5ff7032ae79ec4dbae6503c3def89ded50ab0708.zip) · [查看原始 PR](https://github.com/KeyStarr/SoloStone/pull/369)
 
 ## 使用方式
 
