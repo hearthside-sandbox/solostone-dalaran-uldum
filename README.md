@@ -4,9 +4,9 @@ SoloStone 双冒险源码 · PR #369
 
 [中文页面](https://hearthside-sandbox.github.io/solostone-dalaran-uldum/) · [English](https://hearthside-sandbox.github.io/solostone-dalaran-uldum/en.html)
 
-## 双冒险安装补丁 adventure.2（SoloStone Mod 基线 1.1.0 · TOM V2.0）
+## 双冒险安装补丁 adventure.3（SoloStone Mod 基线 1.1.0 · TOM V2.0）
 
-[下载达拉然与奥丹姆双冒险补丁（24.3 MiB）](https://hearthside-sandbox.github.io/solostone-dalaran-uldum/downloads/SoloStone-Mod-Adventures-adventure.2.zip)
+[下载达拉然与奥丹姆双冒险补丁（24.3 MiB）](https://hearthside-sandbox.github.io/solostone-dalaran-uldum/downloads/SoloStone-Mod-Adventures-adventure.3.zip)
 
 适用于 SoloStone Mod 全量基线 1.1.0（TOM V2.0 核心，宿主 AB4DD415、引擎 E1CF2FAA）和炉石客户端 37.0.0.254477。退出游戏和启动器，解压后运行「检查兼容性.cmd」，通过后运行「导入双冒险补丁.cmd」。选择包含 install.json 和 app 的安装根目录。重启后从「游戏模式」进入两个冒险。还原工具为「还原导入前核心.cmd」。
 
@@ -14,7 +14,9 @@ SoloStone 双冒险源码 · PR #369
 
 补丁的 source/ 目录是 TOM V2.0 源码与双冒险的三方合并结果。冒险流程 9 组、400 个战斗场景（719 张卡）、TOM V2.0 回归 6 组 59 条断言，以及模拟导入、重复导入、升级、还原测试已通过。游戏内画面和 Boss 语音待实机确认。
 
-SHA-256 为 cba4db58b37cfe02b6e157007d54d4f3850ee73ec67138c65ee61719e1ec5ff8。
+adventure.3 修正：融合怪探险家（古墓惊魂芬利英雄技能召唤的随从）上场后生命值与卡面一致，为 2/2；奥丹姆鲍勃酒馆里展示的随从只作展示，不再触发光环、扳机和战吼等效果。
+
+SHA-256 为 4e5ff6db70a215a4744353ee972d4654d0ff65993e69a1a6d3422f49cd8acfba。
 
 旧版：[基线 1.0.3（TOM R2）补丁](https://hearthside-sandbox.github.io/solostone-dalaran-uldum/downloads/SoloStone-Mod-1.0.3-TOM-R2-Adventures-1.0.3-adventure.1.zip)，SHA-256 8576e241d6287ffee059174bacfb2735613053ac3ab65dc63873c7ccb08c790a。
 
