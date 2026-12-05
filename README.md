@@ -4,15 +4,19 @@ SoloStone 双冒险源码 · PR #369
 
 [中文页面](https://hearthside-sandbox.github.io/solostone-dalaran-uldum/) · [English](https://hearthside-sandbox.github.io/solostone-dalaran-uldum/en.html)
 
-## SoloStone Mod 1.0.3 · TOM R2 安装补丁
+## 双冒险安装补丁 adventure.2（SoloStone Mod 基线 1.1.0 · TOM V2.0）
 
-[下载达拉然与奥丹姆双冒险补丁（24.2 MiB）](https://hearthside-sandbox.github.io/solostone-dalaran-uldum/downloads/SoloStone-Mod-1.0.3-TOM-R2-Adventures-1.0.3-adventure.1.zip)
+[下载达拉然与奥丹姆双冒险补丁（24.3 MiB）](https://hearthside-sandbox.github.io/solostone-dalaran-uldum/downloads/SoloStone-Mod-Adventures-adventure.2.zip)
 
-适用于 SoloStone Mod 全量基线 1.0.3、TOM R2 核心和炉石客户端 37.0.0.254477。退出游戏和启动器，解压后运行「检查兼容性.cmd」，通过后运行「导入双冒险补丁.cmd」。选择包含 install.json 和 app 的安装根目录。重启后从「游戏模式」进入两个冒险。
+适用于 SoloStone Mod 全量基线 1.1.0（TOM V2.0 核心，宿主 AB4DD415、引擎 E1CF2FAA）和炉石客户端 37.0.0.254477。退出游戏和启动器，解压后运行「检查兼容性.cmd」，通过后运行「导入双冒险补丁.cmd」。选择包含 install.json 和 app 的安装根目录。重启后从「游戏模式」进入两个冒险。还原工具为「还原导入前核心.cmd」。
 
-补丁的 source/ 目录包含适配后的完整源码。还原工具为「还原TOM基线.cmd」。400 个战斗场景以及模拟安装和还原测试已通过。游戏内画面和 Boss 语音待实机确认。
+导入脚本不再写死基线版本：支持的基线、补丁哈希和冲突模组都写在补丁的 manifest.json 里，适配新基线只需换 DLL 和清单（做法见 source/ 里的 release-adventure/README.md）。装过旧版补丁的直接导入，会先还原旧补丁再升级；用基线安装器覆盖过核心的，旧导入记录会自动归档。装有 DIY 模组（HearthCardSkills / HearthCardDiy）时导入会被拒绝，请先移走。
 
-SHA-256 为 8576e241d6287ffee059174bacfb2735613053ac3ab65dc63873c7ccb08c790a。
+补丁的 source/ 目录是 TOM V2.0 源码与双冒险的三方合并结果。冒险流程 9 组、400 个战斗场景（719 张卡）、TOM V2.0 回归 6 组 59 条断言，以及模拟导入、重复导入、升级、还原测试已通过。游戏内画面和 Boss 语音待实机确认。
+
+SHA-256 为 cba4db58b37cfe02b6e157007d54d4f3850ee73ec67138c65ee61719e1ec5ff8。
+
+旧版：[基线 1.0.3（TOM R2）补丁](https://hearthside-sandbox.github.io/solostone-dalaran-uldum/downloads/SoloStone-Mod-1.0.3-TOM-R2-Adventures-1.0.3-adventure.1.zip)，SHA-256 8576e241d6287ffee059174bacfb2735613053ac3ab65dc63873c7ccb08c790a。
 
 ## 原始 PR #369 源码
 
